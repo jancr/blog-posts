@@ -13,19 +13,6 @@ Now your jet fires a missile, and the irregular object and the coin land on red.
 observation update you equally in all three cases? Or are you more sure about the link between the
 red button and the missiles than between the coin toss and the red side?
 
-Let $\theta = P(\mathrm{red})$. The summary $\mathbb{E}[\theta] = 0.5$ throws away almost everything that matters. What differs is the distribution you have over the possible values of $\theta$:
-
-$$
-\theta \sim \operatorname{Beta}(\alpha, \beta), \qquad
-p(\theta \mid \alpha, \beta) = \frac{\theta^{\alpha - 1}(1 - \theta)^{\beta - 1}}{B(\alpha, \beta)}.
-$$
-
-For all three priors, symmetry gives
-
-$$
-\mathbb{E}[\theta] = \frac{\alpha}{\alpha + \beta} = 0.5.
-$$
-
 The thesis of this post is that these 3 scenarios differ even though their prior summaries are
 equal, because which part of the probability of the probability they assign high and low credence
 to differs. And thus the simple Bayesian update rules all rationalists know will fail them
